@@ -13180,5 +13180,31 @@
     "start_date_local": "2026-11-25T18:06:13Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 41232.6,
+    "elevation_gain": 203.0,
+    "id": "21168769253",
+    "moving_time": 3649.0,
+    "name": "Zwift - Pacer Group Ride with Yumi",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-29T17:05:43Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 5125.9,
+    "elevation_gain": 55.0,
+    "id": "21169171710",
+    "moving_time": 1729.0,
+    "name": "L\u00f8b om aftenen",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-29T18:17:46Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
