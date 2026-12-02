@@ -13206,5 +13206,18 @@
     "start_date_local": "2026-11-29T18:17:46Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 8427.4,
+    "elevation_gain": 64.0,
+    "id": "21190153616",
+    "moving_time": 2675.0,
+    "name": "L\u00f8b om eftermiddagen",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-01T15:34:56Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
