@@ -13219,5 +13219,31 @@
     "start_date_local": "2026-12-01T15:34:56Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 33125.1,
+    "elevation_gain": 416.0,
+    "id": "21203887856",
+    "moving_time": 3630.0,
+    "name": "Zwift - 10/8/4min Threshold",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-02T16:39:13Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 9644.6,
+    "elevation_gain": 51.0,
+    "id": "21204064751",
+    "moving_time": 884.0,
+    "name": "Zwift - Pacer Group Ride with Coco",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-02T17:40:59Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

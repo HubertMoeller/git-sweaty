@@ -9152,6 +9152,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21190153616",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 16,
+      "name": "Zwift - 10/8/4min Threshold",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21203887856",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 17,
+      "name": "Zwift - Pacer Group Ride with Coco",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21204064751",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -17616,6 +17634,16 @@
           "distance": 41232.6,
           "elevation_gain": 203.0,
           "moving_time": 3649.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21203887856",
+            "21204064751"
+          ],
+          "count": 2,
+          "distance": 42769.7,
+          "elevation_gain": 467.0,
+          "moving_time": 4514.0
         }
       },
       "WeightTraining": {
@@ -18117,7 +18145,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T12:53:39.669876+00:00",
+  "generated_at": "2026-12-03T17:02:16.737875+00:00",
   "other_bucket": "OtherSports",
   "repo": "HubertMoeller/git-sweaty",
   "source": "strava",
