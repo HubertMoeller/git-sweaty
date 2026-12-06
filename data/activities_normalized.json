@@ -13245,5 +13245,18 @@
     "start_date_local": "2026-12-02T17:40:59Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 9644.0,
+    "elevation_gain": 52.0,
+    "id": "21252483826",
+    "moving_time": 3379.0,
+    "name": "L\u00f8b om eftermiddagen",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-06T16:44:11Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
