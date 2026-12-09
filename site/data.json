@@ -9179,6 +9179,33 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21252483826",
       "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 9,
+      "name": "Zwift - Pacer Group Ride with Coco",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21269893636",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 9,
+      "name": "Zwift - Pacer Group Ride with Maria",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21270264283",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 10,
+      "name": "L\u00f8b om morgenen",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21270751284",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16845,6 +16872,15 @@
           "distance": 9644.0,
           "elevation_gain": 52.0,
           "moving_time": 3379.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21270751284"
+          ],
+          "count": 1,
+          "distance": 7698.1,
+          "elevation_gain": 62.0,
+          "moving_time": 2389.0
         }
       },
       "Swim": {
@@ -17662,6 +17698,16 @@
           "distance": 42769.7,
           "elevation_gain": 467.0,
           "moving_time": 4514.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21269893636",
+            "21270264283"
+          ],
+          "count": 2,
+          "distance": 30717.1,
+          "elevation_gain": 207.0,
+          "moving_time": 3428.0
         }
       },
       "WeightTraining": {
@@ -18163,7 +18209,7 @@
       }
     }
   },
-  "generated_at": "2026-12-08T04:00:22.116729+00:00",
+  "generated_at": "2026-12-09T01:11:12.580263+00:00",
   "other_bucket": "OtherSports",
   "repo": "HubertMoeller/git-sweaty",
   "source": "strava",
