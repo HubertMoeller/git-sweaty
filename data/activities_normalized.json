@@ -13297,5 +13297,18 @@
     "start_date_local": "2026-12-08T10:28:58Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 33071.2,
+    "elevation_gain": 315.0,
+    "id": "21295268332",
+    "moving_time": 4975.0,
+    "name": "Cykeltur om morgenen",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-10T09:50:40Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
