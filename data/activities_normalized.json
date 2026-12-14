@@ -13336,5 +13336,31 @@
     "start_date_local": "2026-12-12T14:00:00Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 48226.8,
+    "elevation_gain": 411.0,
+    "id": "21329008647",
+    "moving_time": 7740.0,
+    "name": "Cykeltur om morgenen",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-13T09:08:08Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 4824.6,
+    "elevation_gain": 56.0,
+    "id": "21329791014",
+    "moving_time": 1551.0,
+    "name": "L\u00f8b til frokost",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-13T11:40:21Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

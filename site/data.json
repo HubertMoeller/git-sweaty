@@ -9233,6 +9233,24 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21321872923",
       "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 9,
+      "name": "Cykeltur om morgenen",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21329008647",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 11,
+      "name": "L\u00f8b til frokost",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21329791014",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -15886,6 +15904,15 @@
           "distance": 33071.2,
           "elevation_gain": 315.0,
           "moving_time": 4975.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21329008647"
+          ],
+          "count": 1,
+          "distance": 48226.8,
+          "elevation_gain": 411.0,
+          "moving_time": 7740.0
         }
       },
       "Run": {
@@ -16926,6 +16953,15 @@
           "distance": 11573.0,
           "elevation_gain": 140.0,
           "moving_time": 4090.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21329791014"
+          ],
+          "count": 1,
+          "distance": 4824.6,
+          "elevation_gain": 56.0,
+          "moving_time": 1551.0
         }
       },
       "Swim": {
@@ -18263,7 +18299,7 @@
       }
     }
   },
-  "generated_at": "2026-12-13T05:50:12.468526+00:00",
+  "generated_at": "2026-12-14T05:26:56.542755+00:00",
   "other_bucket": "OtherSports",
   "repo": "HubertMoeller/git-sweaty",
   "source": "strava",
