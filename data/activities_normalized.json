@@ -13362,5 +13362,31 @@
     "start_date_local": "2026-12-13T11:40:21Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 35285.1,
+    "elevation_gain": 145.0,
+    "id": "21352003938",
+    "moving_time": 3619.0,
+    "name": "Zwift - Pacer Group Ride with Maria",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-15T10:33:34Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 8689.9,
+    "elevation_gain": 23.0,
+    "id": "21352637343",
+    "moving_time": 2561.0,
+    "name": "L\u00f8b til frokost",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-15T11:46:04Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
