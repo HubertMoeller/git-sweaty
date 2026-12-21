@@ -13403,6 +13403,19 @@
     "year": 2026
   },
   {
+    "date": "2026-12-19",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21414253657",
+    "moving_time": 3600.0,
+    "name": "Styrketr\u00e6ning om morgenen",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-19T09:00:00Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
     "date": "2026-12-20",
     "distance": 75561.9,
     "elevation_gain": 293.0,

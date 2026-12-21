@@ -9280,6 +9280,15 @@
       "year": 2026
     },
     {
+      "date": "2026-12-19",
+      "hour": 9,
+      "name": "Styrketr\u00e6ning om morgenen",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21414253657",
+      "year": 2026
+    },
+    {
       "date": "2026-12-20",
       "hour": 15,
       "name": "Zwift - Pacer Group Ride with Coco",
@@ -18385,11 +18394,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 5400.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21414253657"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3600.0
         }
       }
     }
   },
-  "generated_at": "2026-12-20T19:05:52.126134+00:00",
+  "generated_at": "2026-12-21T22:24:13.431748+00:00",
   "other_bucket": "OtherSports",
   "repo": "HubertMoeller/git-sweaty",
   "source": "strava",
