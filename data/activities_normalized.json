@@ -13453,5 +13453,18 @@
     "start_date_local": "2026-12-22T14:06:03Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 7217.6,
+    "elevation_gain": 40.0,
+    "id": "21442409886",
+    "moving_time": 2406.0,
+    "name": "L\u00f8b til frokost",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-23T12:23:43Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
