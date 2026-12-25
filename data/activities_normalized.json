@@ -13466,5 +13466,18 @@
     "start_date_local": "2026-12-23T12:23:43Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 34691.7,
+    "elevation_gain": 234.0,
+    "id": "21463114065",
+    "moving_time": 5252.0,
+    "name": "Cykeltur til frokost",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-25T11:25:10Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
