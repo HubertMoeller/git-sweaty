@@ -13492,5 +13492,31 @@
     "start_date_local": "2026-12-26T15:30:40Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 1900.0,
+    "elevation_gain": 0.0,
+    "id": "21489577969",
+    "moving_time": 2400.0,
+    "name": "Sv\u00f8mning om eftermiddagen",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-27T15:30:00Z",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 48695.6,
+    "elevation_gain": 392.0,
+    "id": "21497034777",
+    "moving_time": 7886.0,
+    "name": "Cykeltur til frokost",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-28T12:25:12Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
