@@ -18533,7 +18533,7 @@
       }
     }
   },
-  "generated_at": "2026-12-31T21:13:22.429979+00:00",
+  "generated_at": "2027-01-01T21:36:07.685893+00:00",
   "other_bucket": "OtherSports",
   "repo": "HubertMoeller/git-sweaty",
   "source": "strava",
@@ -18610,6 +18610,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
